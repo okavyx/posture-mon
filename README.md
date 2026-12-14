@@ -1,8 +1,8 @@
 # Posture Monitor
 
-![A person resting their chin on one hand, with the hand, wrist and lowered elbow highlighted](docs/images/banner.png)
+![Okavyx Posture Monitor says “Get off your elbow!” as a person rests their chin on one hand](docs/images/banner.png)
 
-*AI-generated illustration of the posture the app detects. The [dashboard screenshot](#dashboard) below shows the actual interface.*
+*AI-generated illustration of an optional voice reminder. You can customise the wording in ElevenLabs mode. The [dashboard screenshot](#dashboard) below shows the actual interface.*
 
 Posture Monitor is a private browser app that watches for the posture where a hand supports the lower face while the same-side arm is folded and the elbow is lowered. When that pose persists, it gives a configurable audible and visual reminder to reset.
 
