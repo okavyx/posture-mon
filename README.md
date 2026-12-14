@@ -1,8 +1,14 @@
-# Posture Monitor
+# ![Posture Monitor](docs/images/banner.png)
 
 Posture Monitor is a private browser app that watches for the posture where a hand supports the lower face while the same-side arm is folded and the elbow is lowered. When that pose persists, it gives a configurable audible and visual reminder to reset.
 
 All camera processing happens locally in the browser. The app does not record video, upload frames or landmarks, identify the person, use telemetry, or require an app account. ElevenLabs mode sends only the selected voice ID and reminder text to ElevenLabs when an audio clip is prepared.
+
+## Dashboard
+
+![Posture Monitor with the camera off, showing alert options, sensitivity, tracking and calibration controls](docs/images/dashboard.png)
+
+The camera stays off until you select **Start monitoring** and grant permission. You can use **Test alert** to check the sound first.
 
 ## Run locally
 

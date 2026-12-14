@@ -42,3 +42,6 @@ temp/
 .idea/
 .vscode/
 *~
+
+# Local API key exports
+*-api-key.txt
