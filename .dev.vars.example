@@ -1,0 +1,3 @@
+# The working secret belongs in macOS Keychain, not in this file.
+# Keychain service: posture-mon/elevenlabs/api-key
+ELEVENLABS_API_KEY=""
