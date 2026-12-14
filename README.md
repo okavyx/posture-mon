@@ -1,4 +1,8 @@
-# ![Posture Monitor](docs/images/banner.png)
+# Posture Monitor
+
+![A person resting their chin on one hand, with the hand, wrist and lowered elbow highlighted](docs/images/banner.png)
+
+*AI-generated illustration of the posture the app detects. The [dashboard screenshot](#dashboard) below shows the actual interface.*
 
 Posture Monitor is a private browser app that watches for the posture where a hand supports the lower face while the same-side arm is folded and the elbow is lowered. When that pose persists, it gives a configurable audible and visual reminder to reset.
 
